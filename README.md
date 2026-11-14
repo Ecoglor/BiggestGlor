@@ -1,3 +1,10 @@
+# welcome back
+13/11/26
+
+i broke the site a long time ago
+but fixed it. but also removed like everything.
+sory
+
 # good
 25/9/26
 
